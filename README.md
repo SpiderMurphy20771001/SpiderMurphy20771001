@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./terminal.svg" alt="Black-Ice Terminal" width="100%" />
+</div>
+<div align="center">
 
 <a href="https://github.com/SpiderMurphy20771001">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=FF003C&center=true&vCenter=true&width=720&height=48&lines=%3E+BREACHING+BLACK-ICE...+%2F%2F+ACCESS+GRANTED;%3E+NETRUNNER_ID%3A+SPIDER_MURPHY_2077;%3E+WATSON_SECTOR+%2F%2F+NCPD_BOUNTY%3A+0.5_STAR;%3E+ILLUSTRATOR+%2F%2F+ZERO_TELEMETRY_ARSENAL" alt="Cyberpunk Typing Terminal" />
