@@ -1,14 +1,40 @@
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 68" width="740" height="68">
+  <defs>
+    <clipPath id="typing-mask">
+      <rect x="24" y="16" width="0" height="40">
+        <animate attributeName="width" values="0;635;635;0;0" keyTimes="0;0.55;0.85;0.95;1" dur="6.5s" calcMode="discrete" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <style>
+      .bg { fill: #0d1117; stroke: #ff003c; stroke-width: 1.5; }
+      .header { font: 600 10px 'JetBrains Mono', Consolas, monospace; fill: #00f0ff; letter-spacing: 1.5px; }
+      .cmd { font: 700 18px 'JetBrains Mono', Consolas, monospace; fill: #ff003c; }
+      .cursor { fill: #fcee0a; animation: blink 0.8s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      #type-box { animation: reveal 6.5s steps(44, end) infinite; }
+      @keyframes reveal {
+        0% { width: 0px; }
+        55%, 85% { width: 635px; }
+        95%, 100% { width: 0px; }
+      }
+    </style>
+    <clipPath id="css-typing">
+      <rect id="type-box" x="24" y="18" width="635" height="38" />
+    </clipPath>
+  </defs>
 
-<a href="https://github.com/SpiderMurphy20771001">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=FF003C&center=true&vCenter=true&width=720&height=48&lines=%3E+BREACHING+BLACK-ICE...+%2F%2F+ACCESS+GRANTED;%3E+NETRUNNER_ID%3A+SPIDER_MURPHY_2077;%3E+WATSON_SECTOR+%2F%2F+NCPD_BOUNTY%3A+0.5_STAR;%3E+ILLUSTRATOR+%2F%2F+ZERO_TELEMETRY_ARSENAL" alt="Cyberpunk Typing Terminal" />
-</a>
+  
+  <rect class="bg" x="2" y="2" width="736" height="64" rx="6" />
+  <text class="header" x="24" y="17">[ WATSON_NET // BLACK-ICE_TERMINAL_V2.077 ]</text>
+  <circle cx="696" cy="13" r="3.5" fill="#ff003c" />
+  <circle cx="710" cy="13" r="3.5" fill="#fcee0a" />
+  <circle cx="724" cy="13" r="3.5" fill="#00f0ff" />
 
-![Role](https://img.shields.io/badge/CLASS-ILLUSTRATOR_%2F%2F_INDEPENDENT_NETRUNNER-ff003c?style=for-the-badge&labelColor=0d1117)
-![Bounty](https://img.shields.io/badge/NCPD_BOUNTY-★☆☆☆☆_(0.5_WARNING)-fcee0a?style=for-the-badge&labelColor=0d1117)
-![Zone](https://img.shields.io/badge/SECTOR-WATSON_DISTRICT-00f0ff?style=for-the-badge&labelColor=0d1117)
-
-</div>
+  
+  <g clip-path="url(#css-typing)">
+    <text class="cmd" x="24" y="47">&gt; ID: SPIDER_MURPHY // ILLUSTRATOR &amp; NETRUNNER_</text>
+  </g>
+</svg>
 
 ---
 
